@@ -17,7 +17,12 @@ def scrape():
     save_files(images, 'images')
     save_files(audio, 'audio')
     save_videos(video, 'video')
-    return jsonify({'message': 'Scraping and saving completed successfully.'})
+    return jsonify({
+        'message': 'Scraping and saving completed successfully.',
+        'images': images,
+        'audio': audio,
+        'video': video
+    })
 
 def scrape_website(url):
     response = requests.get(url)

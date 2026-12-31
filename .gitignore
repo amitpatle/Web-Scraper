@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Downloaded scraped media
+static/images/
+static/audio/
+static/video/
